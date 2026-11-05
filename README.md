@@ -46,6 +46,20 @@
 
 > Prototype screenshots · sample data only · identifying fields intentionally blurred
 
+## Completion evidence
+
+학교와 CJ Foods Philippines에서 발급한 수료·기업실습 증빙입니다. 순천향대학교 발급본 두 장은 촬영 각도만 보정했으며 마스킹이나 워터마크를 적용하지 않았습니다. CJ Foods Philippines 발급본만 공개 목적에 불필요한 회사 담당자 정보를 가렸습니다.
+
+- **CJFPH 인턴십 수료증:** 담당자 자필 서명, 이메일, 전화번호, 회사 상세 주소 및 스캔 메타데이터 마스킹
+- **순천향대학교 기업실습 이수 증명서:** 2026.06.25–07.17 CJ Foods Philippines 기업실습 이수 증빙
+- **순천향대학교 GII 수료증:** UST와 함께한 3일간의 Glocal Insight & Innovation 대학 교류 프로그램 수료 증빙
+
+| CJ Foods Philippines | SCH Internship Completion | SCH GII Program Completion |
+|---|---|---|
+| [![CJ Foods Philippines 인턴십 수료증 공개용 사본](./public/evidence/certificates/cjfph-completion-public.png)](./public/evidence/certificates/cjfph-completion-public.png) | [![순천향대학교 기업실습 이수 증명서 공개용 사본](./public/evidence/certificates/sch-internship-completion-public.png)](./public/evidence/certificates/sch-internship-completion-public.png) | [![순천향대학교 글로벌 프로그램 수료증 공개용 사본](./public/evidence/certificates/sch-program-completion-public.png)](./public/evidence/certificates/sch-program-completion-public.png) |
+
+> 촬영 원본과 CJFPH 원본 PDF는 이 저장소에 포함하지 않습니다. 이미지는 인턴십 및 대학 교류 경험을 설명하기 위한 포트폴리오 증빙입니다.
+
 ## Public disclosure policy
 
 이 저장소는 다음 원칙을 따릅니다.

@@ -253,6 +253,36 @@ function App() {
             </figure>
           </div>
           <p className="evidence-note">Prototype screenshots · sample data only · identifying fields intentionally blurred</p>
+
+          <div className="credential-heading">
+            <p className="eyebrow">Completion evidence</p>
+            <h3>수료 및 기업실습 증빙</h3>
+            <p>
+              순천향대학교 발급 증명서 두 장은 촬영 각도만 보정해 발급 내용을 그대로 표시했습니다. CJ Foods Philippines
+              발급본은 회사 담당자 서명·연락처·상세 주소를 가리고 비공식 사본 워터마크를 표시했습니다.
+            </p>
+          </div>
+          <div className="credential-grid">
+            <figure>
+              <a className="credential-frame" href="/evidence/certificates/cjfph-completion-public.png" target="_blank" rel="noreferrer">
+                <img src="/evidence/certificates/cjfph-completion-public.png" alt="개인정보와 서명이 마스킹된 CJ Foods Philippines 인턴십 수료증 공개용 사본" />
+              </a>
+              <figcaption><strong>CJ Foods Philippines</strong><span>현지 법인 발급 인턴십 수료 증명</span></figcaption>
+            </figure>
+            <figure>
+              <a className="credential-frame" href="/evidence/certificates/sch-internship-completion-public.png" target="_blank" rel="noreferrer">
+                <img src="/evidence/certificates/sch-internship-completion-public.png" alt="순천향대학교 기업실습 이수 증명서" />
+              </a>
+              <figcaption><strong>Internship Completion</strong><span>순천향대학교 기업실습 이수 증명</span></figcaption>
+            </figure>
+            <figure>
+              <a className="credential-frame" href="/evidence/certificates/sch-program-completion-public.png" target="_blank" rel="noreferrer">
+                <img src="/evidence/certificates/sch-program-completion-public.png" alt="순천향대학교 GII 대학 교류 프로그램 수료증" />
+              </a>
+              <figcaption><strong>GII Program Completion</strong><span>UST와 함께한 3일간의 대학 교류 프로그램 수료 증명</span></figcaption>
+            </figure>
+          </div>
+          <p className="evidence-note">School certificates shown as issued · company contact details and signatures redacted</p>
         </section>
 
         <section className="process section-pad" id="process">
