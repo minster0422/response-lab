@@ -36,6 +36,16 @@
 
 비개발 조직에서도 검토할 수 있는 업무용 AI 아이디어를 단계별로 정리했습니다. 기술 가능성뿐 아니라 데이터 접근 권한, 개인정보, 담당자 검증, 운영 주체를 함께 고려했습니다.
 
+## Prototype evidence
+
+아래 이미지는 예시 데이터로 검증한 프로토타입 화면입니다. 식별 가능한 값과 주소는 블러 처리했으며 회사의 실제 운영 데이터는 포함하지 않습니다.
+
+| Shared order workflow | Planning input review |
+|---|---|
+| ![식별 정보가 블러 처리된 주문 협업 화면](./public/evidence/order-sheet-blurred.png) | ![식별 정보가 블러 처리된 공유 카트 화면](./public/evidence/shared-cart-blurred.png) |
+
+> Prototype screenshots · sample data only · identifying fields intentionally blurred
+
 ## Public disclosure policy
 
 이 저장소는 다음 원칙을 따릅니다.
