@@ -1,5 +1,8 @@
 node_modules/
 dist/
 *.log
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
 tools/*.zip
 tools/node-v24.14.1-win-x64/
