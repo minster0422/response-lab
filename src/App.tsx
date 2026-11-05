@@ -106,6 +106,21 @@ const competencies = [
   ['Responsible AI', 'AI가 계산 사실을 만들지 않도록 데이터 로직과 해석 역할을 분리']
 ];
 
+const researchQuestions = [
+  {
+    title: 'Data quality-aware decision support',
+    text: '누락·불일치가 있는 현업 데이터에서도 판단 근거와 불확실성을 함께 제시하는 방법'
+  },
+  {
+    title: 'Human-in-the-loop AI',
+    text: 'AI가 검증된 계산 결과를 설명하고, 담당자의 확인과 책임 있는 의사결정을 지원하도록 설계·평가하는 방법'
+  },
+  {
+    title: 'Operational optimization',
+    text: '실제 제약과 예외가 많은 업무에서 최적화·예측 결과를 사용 가능한 도구와 프로세스로 연결하는 방법'
+  }
+];
+
 const safeguards = [
   '실제 주문·매출·고객·제품·직원 데이터 미포함',
   '회사 소유 소스코드, 데이터베이스, 스키마 미공개',
@@ -133,6 +148,7 @@ function App() {
           <a href="#evidence">Evidence</a>
           <a href="#process">Process</a>
           <a href="#learning">Learning</a>
+          <a href="#research">Research</a>
           <a href="#safety">Disclosure</a>
         </nav>
       </header>
@@ -319,6 +335,29 @@ function App() {
               ))}
             </div>
           </div>
+        </section>
+
+        <section className="research section-pad" id="research">
+          <div className="section-heading">
+            <p className="eyebrow">Graduate research direction</p>
+            <h2>현업 경험에서 출발한 연구 질문</h2>
+            <p>
+              이번 경험은 완성된 연구 결과가 아니라, 데이터와 AI가 실제 의사결정에 쓰이기 위해 무엇이 필요한지
+              구체적으로 관찰한 출발점입니다.
+            </p>
+          </div>
+          <div className="research-grid">
+            {researchQuestions.map((item, index) => (
+              <article key={item.title}>
+                <span>{String(index + 1).padStart(2, '0')}</span>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="research-boundary">
+            Research interest, not a research claim · 향후 대학원에서 탐구하고 싶은 문제의식을 정리한 것입니다.
+          </p>
         </section>
 
         <section className="safety section-pad" id="safety">

@@ -160,6 +160,14 @@ button { color: inherit; }
 .competency-list h3 { margin: 0; color: var(--blue); font-size: 13px; }
 .competency-list p { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.65; }
 
+.research { background: #dfeaec; }
+.research-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.research-grid article { min-height: 250px; padding: 30px; border: 1px solid rgba(20,43,61,.13); border-radius: 24px; background: rgba(255,255,255,.55); }
+.research-grid article > span { color: var(--orange); font-size: 11px; font-weight: 900; letter-spacing: .12em; }
+.research-grid h3 { margin: 48px 0 0; color: var(--navy); font-size: 21px; line-height: 1.35; letter-spacing: -.02em; }
+.research-grid p { margin: 16px 0 0; color: #4f5e66; font-size: 14px; line-height: 1.75; word-break: keep-all; }
+.research-boundary { margin: 28px 0 0; color: #65747b; font-size: 10px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+
 .safety { background: var(--orange); }
 .safety-card { display: grid; grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr); gap: 80px; padding: 64px; border-radius: 34px; background: #fff8f0; }
 .safety-card .eyebrow { color: #b64c28; }
@@ -179,6 +187,7 @@ footer { display: flex; justify-content: space-between; padding: 26px max(5vw,32
   .hero { grid-template-columns: 1fr; min-height: auto; }
   .hero-visual { max-width: 700px; }
   .work-layout, .learning-grid, .safety-card { grid-template-columns: 1fr; }
+  .research-grid { grid-template-columns: 1fr; }
   .timeline { grid-template-columns: repeat(2, 1fr); }
   .timeline article { border-bottom: 1px solid rgba(255,255,255,.14); }
   .context-strip { grid-template-columns: repeat(3,1fr); }
@@ -204,6 +213,7 @@ footer { display: flex; justify-content: space-between; padding: 26px max(5vw,32
   .credential-frame { max-width: 420px; margin: 0 auto; }
   .timeline { grid-template-columns: 1fr; }.timeline article { min-height: 0; border-right: 0; }.timeline article > p { margin-top: 28px; }
   .competency-list { grid-template-columns: 1fr; }.competency-list article, .competency-list article:nth-child(odd), .competency-list article:nth-child(even) { padding: 24px 0; border-right: 0; }
+  .research-grid article { min-height: 0; }
   .safety-card { gap: 34px; padding: 34px 22px; }
   footer { display: grid; gap: 8px; text-align: center; }
 }

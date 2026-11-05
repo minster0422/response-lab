@@ -1,8 +1,24 @@
 # CJ Foods Philippines Internship — Public Case Study
 
+[![Portfolio build](https://github.com/minster0422/cjfph-internship-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/minster0422/cjfph-internship-case-study/actions/workflows/ci.yml)
+
 > 개인 포트폴리오용 공개 사례 연구입니다. 회사의 공식 문서·제품·소스 저장소가 아닙니다.
 
 2026년 여름 CJ Foods Philippines에서 수행한 AI·데이터·업무자동화 인턴십을 **회사 내부 정보 없이** 정리한 저장소입니다. 실제 데이터, 회사 소유 소스코드, 내부 문서, 회의록, 계정, 배포 주소, 데이터베이스 구조는 포함하지 않습니다.
+
+**Quick links:** [한눈에 보기](#at-a-glance) · [업무 흐름](#three-workstreams) · [프로토타입 증빙](#prototype-evidence) · [수료 증빙](#completion-evidence) · [대학원 연구 연결점](#relevance-to-graduate-study) · [공개 원칙](#public-disclosure-policy)
+
+> **English summary:** A confidentiality-safe case study of an AI, data, and operations internship at CJ Foods Philippines. It documents my problem-framing, prototyping, validation, and handoff process without publishing company data, internal source code, or operational documents.
+
+## At a glance
+
+| 관점 | 요약 |
+|---|---|
+| 문제 | 반복적인 스프레드시트 업무, 데이터 품질 확인, 협업 과정의 가시성 부족 |
+| 개인 기여 | 현업 인터뷰, 요구사항 구조화, MVP 설계·구현, 테스트, 배포 준비, 문서화와 인수인계 |
+| 주요 산출물 | Excel MVP, 데스크톱·웹 프로토타입, 합성 데이터 대시보드 시안, AI 활용 제안 및 가이드 |
+| 검증 방식 | 예시·합성 데이터 기능 점검, 사용자 시연과 피드백, 입력 검증 및 예외 흐름 확인 |
+| 공개 한계 | 실제 운영 데이터·회사 소유 코드·내부 문서·성과 수치는 공개하거나 추정하지 않음 |
 
 ## What this portfolio shows
 
@@ -22,6 +38,13 @@
 | 공개 범위 | 역할, 문제 해결 과정, 일반화된 기술 선택, 배운 점 |
 | 비공개 범위 | 실제 데이터·코드·문서·계정·URL·내부 인프라·회의 내용 |
 
+## Context and timeline
+
+| 기간 | 구분 | 의미 |
+|---|---|---|
+| 2026.06.25–06.27 | GII 대학 교류 프로그램 | UST와 함께한 3일간의 Glocal Insight & Innovation 프로그램. 필리핀 현지 대학 교류와 방문 경험 |
+| 2026.06.25–07.17 | CJ Foods Philippines 기업실습 | 이 저장소의 메인 경험. AI·데이터·업무자동화 관점에서 현업 문제를 구조화하고 프로토타입과 문서로 전달 |
+
 ## Three workstreams
 
 ### 1. Operational planning prototype
@@ -35,6 +58,25 @@
 ### 3. Practical AI enablement
 
 비개발 조직에서도 검토할 수 있는 업무용 AI 아이디어를 단계별로 정리했습니다. 기술 가능성뿐 아니라 데이터 접근 권한, 개인정보, 담당자 검증, 운영 주체를 함께 고려했습니다.
+
+## My contribution and validation
+
+- **직접 수행:** 인터뷰 질문 설계, 업무 흐름 정리, 데이터 구조 점검, 프로토타입 구현, 합성 데이터 테스트, 사용자 가이드와 인수인계 자료 작성
+- **협업한 부분:** 현업 담당자가 업무 규칙과 예외 상황을 설명하고, 시연 결과와 사용성에 대한 피드백을 제공
+- **검증한 범위:** 주요 입력·계산·검토 흐름과 오류 처리, 역할별 사용 흐름, 배포 가능한 형태와 문서 전달 가능성
+- **검증하지 않은 범위:** 장기 운영 성과, 실제 매출·비용 개선 효과, 전사 확장성, 프로덕션 수준의 부하·보안 시험
+
+따라서 이 경험은 완성된 상용 시스템의 성과보다, 불명확한 현업 문제를 검증 가능한 작은 단위로 바꾸고 사용자와 함께 개선한 과정을 보여줍니다.
+
+## Relevance to graduate study
+
+이 인턴십을 통해 다음 연구 주제에 관심이 구체화되었습니다.
+
+1. **Data quality-aware decision support** — 누락·불일치가 있는 현업 데이터에서 신뢰할 수 있는 판단 근거를 어떻게 제공할 것인가
+2. **Human-in-the-loop AI** — AI가 계산 사실을 만드는 대신, 검증된 결과를 설명하고 담당자의 판단을 지원하도록 어떻게 설계·평가할 것인가
+3. **Operational optimization** — 실제 제약과 예외가 많은 업무에서 최적화·예측 결과를 사용 가능한 도구로 어떻게 연결할 것인가
+
+이 저장소는 연구 결과를 주장하는 논문 프로젝트가 아니라, 향후 대학원에서 탐구하고 싶은 문제의식이 현업 경험에서 어떻게 형성되었는지를 보여주는 사례 기록입니다.
 
 ## Prototype evidence
 
@@ -96,4 +138,4 @@ npm run build
 
 ## Disclaimer
 
-All views and examples in this repository are synthetic or use sample data with identifying fields blurred. Company names and trademarks belong to their respective owners. This repository does not represent or speak for CJ Foods Philippines.
+Prototype views in this repository are synthetic or use sample data with identifying fields blurred. Completion evidence consists of genuine certificates presented under the disclosure rules described above. Company names and trademarks belong to their respective owners. This repository does not represent or speak for CJ Foods Philippines.
